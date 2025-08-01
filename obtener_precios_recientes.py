@@ -1,7 +1,8 @@
-import pandas as pd
-import os
-import sys
+"""Script para obtener los precios más recientes de los precios-historicos.csv"""
+
 from datetime import datetime
+import os
+import pandas as pd
 from tqdm import tqdm
 
 
